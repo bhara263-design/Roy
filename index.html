@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Car Collection</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .car-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .car-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .car-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .car-info {
+            padding: 15px;
+        }
+
+        .car-info h2 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .car-info p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Car Collection</h1>
+    <p>A showcase of my favorite cars.</p>
+</header>
+
+<div class="container">
+
+    <div class="car-card">
+        <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600" alt="Ford Mustang">
+        <div class="car-info">
+            <h2>Ford Mustang</h2>
+            <p>An iconic American muscle car known for its powerful engine and timeless design.</p>
+        </div>
+    </div>
+
+    <div class="car-card">
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600" alt="Lamborghini">
+        <div class="car-info">
+            <h2>Lamborghini Huracán</h2>
+            <p>A high-performance supercar with stunning looks and exceptional speed.</p>
+        </div>
+    </div>
+
+    <div class="car-card">
+        <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?w=600" alt="Porsche">
+        <div class="car-info">
+            <h2>Porsche 911</h2>
+            <p>A legendary sports car offering precision handling and everyday usability.</p>
+        </div>
+    </div>
+
+    <div class="car-card">
+        <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?w=600" alt="Ferrari">
+        <div class="car-info">
+            <h2>Ferrari 488 GTB</h2>
+            <p>A luxurious Italian supercar combining elegance, speed, and engineering excellence.</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 My Car Collection. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
